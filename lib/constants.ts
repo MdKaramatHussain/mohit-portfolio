@@ -135,7 +135,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     ratio: '9/16',
     media: {
       type: 'video',
-      src: './video-editing/prodcast.mov',
+      src: './video-editing/podcast.mov',
     },
   },
   {
@@ -145,7 +145,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     ratio: '9/16',
     media: {
       type: 'video',
-      src: './video-editing/prodcast1.mov',
+      src: './video-editing/podcast1.mov',
     },
   },
   {
